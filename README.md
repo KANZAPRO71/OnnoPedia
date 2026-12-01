@@ -20,20 +20,23 @@
   - Panduan **Guru, Orang Tua & Prompting**
   - Materi **Kuliah & AI Lokal** (Ollama, Gemma, RAG, dan Keamanan Siber/Pentest)
 - **100% Offline Setelah Install:** Seluruh 30 buku, pencarian lintas bab, serta **36 soal kuis latihan + 15 template prompt** langsung berjalan tanpa koneksi internet.
-- **Tutor AI On-Device (Gemma 4 E2B via LiteRT-LM):**
+- **Tutor AI On-Device (Gemma 4 E2B / LFM3-1.7B-LiteRT via LiteRT-LM):**
   - Berjalan langsung di ponsel (CPU/GPU) tanpa mengirim data ke server.
-  - Terintegrasi dengan fitur **"Tanya Gemma soal bab ini"** saat membaca buku, serta mendukung input gambar/OCR dan suara.
+  - Terintegrasi dengan fitur **"Tanya Gemma soal bab ini"** saat membaca buku, serta mendukung input gambar/OCR dan suara (multimodal pada Gemma 4).
 - **Distribusi Sekolah 3T (Tanpa Kuota):**
   - Guru cukup mengunduh file model `.litertlm` satu kali di tab **Model**, lalu menyebarkannya ke HP siswa lewat **flashdisk OTG**, **Quick Share**, atau **Server LAN Sekolah** (`python -m http.server 8000`).
 
 ---
 
-## Cara Memasang
+## Cara Memasang & Memilih Model AI
 
 1. Unduh **`OnnoPedia-v1.1.0.apk`** dari halaman [Releases](https://github.com/KANZAPRO71/OnnoPedia/releases/tag/v1.1.0).
 2. Buka file APK di HP Android (izinkan instalasi dari sumber ini jika diminta).
 3. Semua buku dan kuis langsung siap digunakan tanpa internet.
-4. *(Opsional untuk mengaktifkan Tutor AI)* Buka tab **Model** → unduh **Gemma-4-E2B-it** via WiFi, atau impor file `.litertlm` dari **OTG / Server LAN Sekolah**.
+4. *(Opsional untuk mengaktifkan Tutor AI)* Buka tab **Model**, lalu pilih model sesuai kapasitas HP:
+   - **Gemma-4-E2B-it** *(default, multimodal gambar + teks)* — untuk HP RAM lebih lega.
+   - **LFM3-1.7B-LiteRT** *(~1,4 GB, tanpa login Hugging Face, ultra efisien & hemat baterai)* — direkomendasikan untuk HP dengan **RAM lebih kecil**, sudah teruji berjalan lancar.
+   - Tersedia juga opsi **Qwen2.5-1.5B**, **DeepSeek-R1-1.5B**, hingga **Gemma3-1B-IT** (584 MB, memerlukan Token HF) atau impor file `.litertlm` dari **OTG / Server LAN Sekolah**.
 
 ---
 
@@ -41,11 +44,11 @@
 
 - Android **7.0 (API 24)** ke atas, arsitektur **ARM64 (`arm64-v8a`)**
 - Untuk membaca 30 e-book & kuis: berjalan ringan di hampir semua HP Android
-- Untuk menjalankan model AI **Gemma 4 E2B** on-device: disarankan RAM minimal **6–8 GB** dan ruang kosong sekitar 3 GB untuk file model
+- Untuk menjalankan AI on-device: disarankan ruang kosong ~2–3 GB; gunakan **LFM3-1.7B-LiteRT** untuk HP dengan RAM lebih kecil atau **Gemma-4-E2B-it** untuk fitur multimodal lengkap
 
 ---
 
 ## Kredit & Lisensi Konten
 
 - Seluruh materi e-book terbuka bersumber dari karya **Prof. Dr. Onno W. Purbo**, **ITTS / InTechPress**, **Aolia Ikhwanudin**, dan **OnnoWiki** sesuai lisensi masing-masing (**CC BY-SA 4.0** / terbuka untuk pendidikan).
-- Mesin AI lokal menggunakan **Google Gemma** (LiteRT-LM) sesuai Gemma Terms of Use.
+- Mesin AI lokal menggunakan **LiteRT-LM** (**Google Gemma**, **LFM3-1.7B-LiteRT**, dll.) sesuai lisensi masing-masing model.
