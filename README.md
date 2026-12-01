@@ -8,8 +8,8 @@
 
 ## Unduh APK (Android ARM64)
 
-- **Halaman Release Terbaru:** [OnnoPedia v1.1.0](https://github.com/KANZAPRO71/OnnoPedia/releases/tag/v1.1.0)
-- **Link Unduh Langsung:** [OnnoPedia-v1.1.0.apk (54,6 MB)](https://github.com/KANZAPRO71/OnnoPedia/releases/download/v1.1.0/OnnoPedia-v1.1.0.apk)
+- **Halaman Release Terbaru:** [OnnoPedia v1.1.1](https://github.com/KANZAPRO71/OnnoPedia/releases/tag/v1.1.1)
+- **Link Unduh Langsung:** [OnnoPedia-v1.1.1.apk (55,6 MB)](https://github.com/KANZAPRO71/OnnoPedia/releases/download/v1.1.1/OnnoPedia-v1.1.1.apk)
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## Cara Memasang & Memilih Model AI
 
-1. Unduh **`OnnoPedia-v1.1.0.apk`** dari halaman [Releases](https://github.com/KANZAPRO71/OnnoPedia/releases/tag/v1.1.0).
+1. Unduh **`OnnoPedia-v1.1.1.apk`** dari halaman [Releases](https://github.com/KANZAPRO71/OnnoPedia/releases/tag/v1.1.1).
 2. Buka file APK di HP Android (izinkan instalasi dari sumber ini jika diminta).
 3. Semua buku dan kuis langsung siap digunakan tanpa internet.
 4. *(Opsional untuk mengaktifkan Tutor AI)* Buka tab **Model**, lalu pilih model sesuai kapasitas HP:
